@@ -70,6 +70,20 @@
 		"dualBytes": null
 	},
 	{
+		"id": "2412.06464",
+		"title": "Gated Delta Networks：用Delta Rule改进Mamba2",
+		"pages": 21,
+		"kind": "latex",
+		"arxiv": "https://arxiv.org/abs/2412.06464v3",
+		"pdf": "2412.06464/paper.zh.pdf",
+		"file": "2412.06464.pdf",
+		"bytes": 413072,
+		"bilingual": false,
+		"dual": null,
+		"dualFile": null,
+		"dualBytes": null
+	},
+	{
 		"id": "2412.14468",
 		"title": "HashAttention：用于更快推理的语义稀疏性",
 		"pages": 17,

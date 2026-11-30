@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "pdfSha256": "9d58d55cb7ad44bc8a952add91b57f322f61b86d50831d252c2763f1abb62eaa",
+  "outline": [
+    {
+      "title": "摘要",
+      "page": 1,
+      "level": 1,
+      "y": 0.25265
+    },
+    {
+      "title": "引言",
+      "page": 1,
+      "level": 1,
+      "y": 0.47219
+    },
+    {
+      "title": "预备知识",
+      "page": 2,
+      "level": 1,
+      "y": 0.30789
+    },
+    {
+      "title": "Mamba2：带衰减的linear attention",
+      "page": 2,
+      "level": 2,
+      "y": 0.34061
+    },
+    {
+      "title": "Delta Networks：带Delta Rule的linear attention",
+      "page": 3,
+      "level": 2,
+      "y": 0.46679
+    },
+    {
+      "title": "Gated Delta Networks",
+      "page": 4,
+      "level": 1,
+      "y": 0.36365
+    },
+    {
+      "title": "模型形式：Gated Delta Rule",
+      "page": 4,
+      "level": 2,
+      "y": 0.38816
+    },
+    {
+      "title": "案例研究：单针大海捞针（S-NIAH）",
+      "page": 4,
+      "level": 2,
+      "y": 0.81158
+    },
+    {
+      "title": "算法：适合硬件的chunkwise训练",
+      "page": 5,
+      "level": 2,
+      "y": 0.54528
+    },
+    {
+      "title": "Gated Delta Networks与混合模型",
+      "page": 6,
+      "level": 2,
+      "y": 0.4278
+    },
+    {
+      "title": "实验",
+      "page": 6,
+      "level": 1,
+      "y": 0.61997
+    },
+    {
+      "title": "相关工作",
+      "page": 9,
+      "level": 1,
+      "y": 0.10296
+    },
+    {
+      "title": "结论",
+      "page": 9,
+      "level": 1,
+      "y": 0.77446
+    },
+    {
+      "title": "致谢",
+      "page": 10,
+      "level": 1,
+      "y": 0.10296
+    },
+    {
+      "title": "参考文献",
+      "page": 10,
+      "level": 1,
+      "y": 0.19883
+    },
+    {
+      "title": "Gated delta rule的扩展WY representation",
+      "page": 20,
+      "level": 1,
+      "y": 0.10296
+    },
+    {
+      "title": "补充实验",
+      "page": 20,
+      "level": 1,
+      "y": 0.55401
+    },
+    {
+      "title": "评估",
+      "page": 20,
+      "level": 2,
+      "y": 0.58681
+    },
+    {
+      "title": "消融实验",
+      "page": 21,
+      "level": 2,
+      "y": 0.53708
+    }
+  ],
+  "original": {
+    "file": "2412.06464/paper.en.pdf",
+    "pages": 22,
+    "sourceUrl": "https://arxiv.org/pdf/2412.06464v3",
+    "sha256": "55f84f2ae9c4e52ff494bfa699499867f5e9e17514994ac71de43888363a5fb9",
+    "outline": [
+      {
+        "title": "Abstract",
+        "page": 1,
+        "level": 1,
+        "y": 0.25066
+      },
+      {
+        "title": "Introduction",
+        "page": 1,
+        "level": 1,
+        "y": 0.52384
+      },
+      {
+        "title": "Preliminary",
+        "page": 2,
+        "level": 1,
+        "y": 0.54384
+      },
+      {
+        "title": "Mamba2: Linear Attention with decay",
+        "page": 2,
+        "level": 2,
+        "y": 0.57484
+      },
+      {
+        "title": "Delta Networks: Linear Attention with Delta Rule",
+        "page": 3,
+        "level": 2,
+        "y": 0.75575
+      },
+      {
+        "title": "Gated Delta Networks",
+        "page": 4,
+        "level": 1,
+        "y": 0.63126
+      },
+      {
+        "title": "Formulation: Gated Delta Rule",
+        "page": 4,
+        "level": 2,
+        "y": 0.65575
+      },
+      {
+        "title": "Case study: Single Needle in a Haystack (S-NIAH)",
+        "page": 5,
+        "level": 2,
+        "y": 0.60848
+      },
+      {
+        "title": "Algorithm: Hardware-efficient Chunkwise training",
+        "page": 6,
+        "level": 2,
+        "y": 0.15469
+      },
+      {
+        "title": "Gated Delta Networks and Hybrid Models",
+        "page": 6,
+        "level": 2,
+        "y": 0.54575
+      },
+      {
+        "title": "Experiments",
+        "page": 6,
+        "level": 1,
+        "y": 0.7602
+      },
+      {
+        "title": "Related Work",
+        "page": 9,
+        "level": 1,
+        "y": 0.67672
+      },
+      {
+        "title": "Conclusion",
+        "page": 10,
+        "level": 1,
+        "y": 0.67702
+      },
+      {
+        "title": "Acknowledgment",
+        "page": 10,
+        "level": 1,
+        "y": 0.81399
+      },
+      {
+        "title": "References",
+        "page": 11,
+        "level": 1,
+        "y": 0.1549
+      },
+      {
+        "title": "Extended WY representation for gated delta rule",
+        "page": 21,
+        "level": 1,
+        "y": 0.10445
+      },
+      {
+        "title": "Experiment Contunued",
+        "page": 21,
+        "level": 1,
+        "y": 0.52066
+      },
+      {
+        "title": "Evaluation",
+        "page": 21,
+        "level": 2,
+        "y": 0.55151
+      },
+      {
+        "title": "Ablation Study",
+        "page": 22,
+        "level": 2,
+        "y": 0.39227
+      }
+    ]
+  }
+}
