@@ -1,5 +1,6 @@
 ---
 import BaseHead from '../components/BaseHead.astro';
+import VisitStats from '../components/VisitStats.astro';
 import { SITE_TITLE } from '../consts';
 import type { ReaderConfig } from '../scripts/reader/config';
 import { type Paper, fileUrl, originalFileName, paperUrl, pdfjsAssetsUrl } from '../utils/papers';
@@ -228,6 +229,8 @@ const config: ReaderConfig = {
 				<p class="noscript">在线阅读需要启用 JavaScript。<a href={config.main.url}>直接打开 PDF</a></p>
 			</noscript>
 		</div>
+
+		<VisitStats />
 
 		<script>
 			import '../scripts/reader/main.ts';

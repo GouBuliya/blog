@@ -1,0 +1,56 @@
+---
+// 不蒜子访问统计。每个访客都会被计数，但数字默认不显示。
+// 站长查看：在任意页面地址后加 #stats，之后本浏览器会一直显示；加 #stats-off 关闭。
+---
+
+<p class="visit-stats" id="visit-stats" hidden>
+	今日 <span id="busuanzi_today_pv">…</span> 次 / <span id="busuanzi_today_uv">…</span> 人
+	<span class="sep">&middot;</span>
+	全站 <span id="busuanzi_site_pv">…</span> 次 / <span id="busuanzi_site_uv">…</span> 人
+	<span class="sep">&middot;</span>
+	本页 <span id="busuanzi_page_pv">…</span> 次 / <span id="busuanzi_page_uv">…</span> 人
+</p>
+
+<script is:inline>
+	(function () {
+		var KEY = 'blog-stats';
+		var hash = location.hash;
+		try {
+			if (hash === '#stats') localStorage.setItem(KEY, '1');
+			else if (hash === '#stats-off') localStorage.removeItem(KEY);
+		} catch (e) {}
+		// 开关只记在浏览器里，不留在网址上，避免同一页面被按两种地址分开计数。
+		if (hash === '#stats' || hash === '#stats-off') {
+			history.replaceState(null, '', location.pathname + location.search);
+		}
+		var on = false;
+		try {
+			on = localStorage.getItem(KEY) === '1';
+		} catch (e) {}
+		if (on) {
+			var el = document.getElementById('visit-stats');
+			if (el) el.hidden = false;
+		}
+		// 页面解析完再单独加载统计脚本：不蒜子变慢或不可用时，不拖累博客自身的加载。
+		document.addEventListener('DOMContentLoaded', function () {
+			var s = document.createElement('script');
+			s.src = 'https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js';
+			s.async = true;
+			document.head.appendChild(s);
+		});
+	})();
+</script>
+
+<style>
+	.visit-stats {
+		margin-top: 0.5rem;
+		text-align: center;
+	}
+	.visit-stats[hidden] {
+		display: none;
+	}
+	.sep {
+		margin: 0 0.4rem;
+		opacity: 0.4;
+	}
+</style>
