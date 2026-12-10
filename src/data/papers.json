@@ -238,6 +238,20 @@
 		"dualBytes": null
 	},
 	{
+		"id": "2512.24880",
+		"title": "mHC：流形约束超连接",
+		"pages": 17,
+		"kind": "latex",
+		"arxiv": "https://arxiv.org/abs/2512.24880v2",
+		"pdf": "2512.24880/paper.zh.pdf",
+		"file": "2512.24880.pdf",
+		"bytes": 718843,
+		"bilingual": false,
+		"dual": null,
+		"dualFile": null,
+		"dualBytes": null
+	},
+	{
 		"id": "2601.08393",
 		"title": "谱球面上的可控 LLM 训练",
 		"pages": 21,

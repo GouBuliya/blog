@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "pdfSha256": "bf048aa3ba42f2b129a88c5e715bb6077a3b28a37e87f5df7e8baac2657fd397",
+  "outline": [
+    {
+      "title": "引言",
+      "page": 3,
+      "level": 1,
+      "y": 0.10101
+    },
+    {
+      "title": "相关工作",
+      "page": 4,
+      "level": 1,
+      "y": 0.22099
+    },
+    {
+      "title": "微观设计",
+      "page": 4,
+      "level": 2,
+      "y": 0.32223
+    },
+    {
+      "title": "宏观设计",
+      "page": 4,
+      "level": 2,
+      "y": 0.49803
+    },
+    {
+      "title": "预备知识",
+      "page": 4,
+      "level": 1,
+      "y": 0.77823
+    },
+    {
+      "title": "数值不稳定性",
+      "page": 5,
+      "level": 2,
+      "y": 0.57584
+    },
+    {
+      "title": "系统开销",
+      "page": 5,
+      "level": 2,
+      "y": 0.82286
+    },
+    {
+      "title": "方法",
+      "page": 6,
+      "level": 1,
+      "y": 0.70889
+    },
+    {
+      "title": "流形约束超连接",
+      "page": 6,
+      "level": 2,
+      "y": 0.75903
+    },
+    {
+      "title": "参数化与流形投影",
+      "page": 7,
+      "level": 2,
+      "y": 0.65444
+    },
+    {
+      "title": "高效基础设施设计",
+      "page": 8,
+      "level": 2,
+      "y": 0.29466
+    },
+    {
+      "title": "算子融合",
+      "page": 8,
+      "level": 3,
+      "y": 0.3708
+    },
+    {
+      "title": "重计算",
+      "page": 9,
+      "level": 3,
+      "y": 0.18373
+    },
+    {
+      "title": "DualPipe中的通信重叠",
+      "page": 9,
+      "level": 3,
+      "y": 0.60958
+    },
+    {
+      "title": "实验",
+      "page": 10,
+      "level": 1,
+      "y": 0.18075
+    },
+    {
+      "title": "实验设置",
+      "page": 10,
+      "level": 2,
+      "y": 0.23066
+    },
+    {
+      "title": "主要结果",
+      "page": 10,
+      "level": 2,
+      "y": 0.37665
+    },
+    {
+      "title": "规模扩展实验",
+      "page": 11,
+      "level": 2,
+      "y": 0.16554
+    },
+    {
+      "title": "稳定性分析",
+      "page": 11,
+      "level": 2,
+      "y": 0.5194
+    },
+    {
+      "title": "结论与展望",
+      "page": 12,
+      "level": 1,
+      "y": 0.37443
+    },
+    {
+      "title": "参考文献",
+      "page": 12,
+      "level": 1,
+      "y": 0.63097
+    },
+    {
+      "title": "附录",
+      "page": 17,
+      "level": 1,
+      "y": 0.10101
+    },
+    {
+      "title": "详细模型规格与超参数",
+      "page": 17,
+      "level": 2,
+      "y": 0.1185
+    }
+  ],
+  "original": {
+    "file": "2512.24880/paper.en.pdf",
+    "pages": 19,
+    "sourceUrl": "https://arxiv.org/pdf/2512.24880v2",
+    "sha256": "d849f4709ed29bfb2751f51e24dc836403f31271d1764dddfba0768d326a75d9",
+    "outline": [
+      {
+        "title": "Introduction",
+        "page": 3,
+        "level": 1,
+        "y": 0.10101
+      },
+      {
+        "title": "Related Works",
+        "page": 4,
+        "level": 1,
+        "y": 0.56831
+      },
+      {
+        "title": "Micro Design",
+        "page": 4,
+        "level": 2,
+        "y": 0.70559
+      },
+      {
+        "title": "Macro Design",
+        "page": 5,
+        "level": 2,
+        "y": 0.14987
+      },
+      {
+        "title": "Preliminary",
+        "page": 5,
+        "level": 1,
+        "y": 0.54474
+      },
+      {
+        "title": "Numerical Instability",
+        "page": 6,
+        "level": 2,
+        "y": 0.53006
+      },
+      {
+        "title": "System Overhead",
+        "page": 6,
+        "level": 2,
+        "y": 0.89535
+      },
+      {
+        "title": "Method",
+        "page": 7,
+        "level": 1,
+        "y": 0.89829
+      },
+      {
+        "title": "Manifold-Constrained Hyper-Connections",
+        "page": 8,
+        "level": 2,
+        "y": 0.39109
+      },
+      {
+        "title": "Parameterization and Manifold Projection",
+        "page": 9,
+        "level": 2,
+        "y": 0.20584
+      },
+      {
+        "title": "Efficient Infrastructure Design",
+        "page": 9,
+        "level": 2,
+        "y": 0.72658
+      },
+      {
+        "title": "Kernel Fusion",
+        "page": 9,
+        "level": 3,
+        "y": 0.82412
+      },
+      {
+        "title": "Recomputing",
+        "page": 10,
+        "level": 3,
+        "y": 0.80498
+      },
+      {
+        "title": "Overlapping Communication in DualPipe",
+        "page": 11,
+        "level": 3,
+        "y": 0.54608
+      },
+      {
+        "title": "Experiments",
+        "page": 11,
+        "level": 1,
+        "y": 0.85833
+      },
+      {
+        "title": "Experimental Setup",
+        "page": 12,
+        "level": 2,
+        "y": 0.30843
+      },
+      {
+        "title": "Main Results",
+        "page": 12,
+        "level": 2,
+        "y": 0.52002
+      },
+      {
+        "title": "Scaling Experiments",
+        "page": 13,
+        "level": 2,
+        "y": 0.39729
+      },
+      {
+        "title": "Stability Analysis",
+        "page": 13,
+        "level": 2,
+        "y": 0.83519
+      },
+      {
+        "title": "Conclusion and Outlook",
+        "page": 14,
+        "level": 1,
+        "y": 0.87495
+      },
+      {
+        "title": "References",
+        "page": 15,
+        "level": 1,
+        "y": 0.50567
+      },
+      {
+        "title": "Appendix",
+        "page": 19,
+        "level": 1,
+        "y": 0.10101
+      },
+      {
+        "title": "Detailed Model Specifications and Hyper-parameters.",
+        "page": 19,
+        "level": 2,
+        "y": 0.1185
+      }
+    ]
+  }
+}
