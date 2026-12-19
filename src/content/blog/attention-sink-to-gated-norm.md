@@ -191,3 +191,7 @@ $$
 我们从 Attention Sink 出发，把 Softmax₁、Gated Attention 和 Gated Norm 串了起来。我们还发现，在 Linear Attention 的读出端，RMSNorm 里的 $\epsilon$ 实际上就是一个虚拟的 Sink。
 
 [^1]: 这里的限制在于「标量」二字。比如 [Qwen 的 GatedNorm](https://arxiv.org/abs/2601.22966) 从归一化后的向量计算逐通道的门，[Kimi Linear 式 (10)](https://arxiv.org/abs/2510.26692) 则从当前 Token 的隐藏状态计算逐通道的门。逐通道门可以改变向量的方向，这一点是一个头共享的 $\epsilon$ 做不到的。
+
+---
+
+说明：本文使用 AI 辅助润色；核心公式推导与主要正文由作者独立完成，未使用 AI 生成。
