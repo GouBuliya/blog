@@ -18,7 +18,7 @@ const recentPosts = posts.slice(0, 5);
   <body>
     <Header />
     <main>
-      <p class="tagline">09 · NLP · ML</p>
+      <p class="tagline">09 年生，喜欢各种优雅而简洁的东西，<span>热爱这个世界。</span><br />不求抵达，只在求索。</p>
       <div class="heading">
         <h1>Recent posts</h1>
         <a href={`${import.meta.env.BASE_URL}/blog`}>All posts &rarr;</a>
@@ -45,6 +45,7 @@ const recentPosts = posts.slice(0, 5);
     font-size: 0.95rem;
     color: var(--fg-secondary);
   }
+  .tagline span { white-space: nowrap; }
   .heading {
     display: flex;
     align-items: baseline;
