@@ -1,14 +1,14 @@
 /* Research-journal blog theme */
 
 :root {
-	--fg: #1a1a2e;
-	--fg-secondary: #555770;
-	--fg-muted: #8b8da3;
-	--bg: #fafaf9;
+	--fg: #242422;
+	--fg-secondary: #51514d;
+	--fg-muted: #6c6c67;
+	--bg: #fff;
 	--bg-surface: #ffffff;
-	--accent: #2563eb;
-	--accent-hover: #1d4ed8;
-	--border: #e5e5e5;
+	--accent: #345c79;
+	--accent-hover: #203e55;
+	--border: #e3e3df;
 	--border-light: #f0f0f0;
 	--code-bg: #f4f4f5;
 	--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
@@ -127,7 +127,7 @@ th {
 
 @media (max-width: 720px) {
 	body { font-size: 16px; }
-	main { padding: 1.5rem 1rem; }
+	main { padding: 1.5rem 0.25rem; }
 	h1 { font-size: 1.6rem; }
 	h2 { font-size: 1.3rem; }
 }
