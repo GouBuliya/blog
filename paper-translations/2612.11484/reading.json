@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "pdfSha256": "5442efb404c94890c1db8fffc47ffb5a7282aee19221dec178ceaf493c006ed7",
+  "outline": [
+    {
+      "title": "引言",
+      "page": 3,
+      "level": 1,
+      "y": 0.41675
+    },
+    {
+      "title": "模型架构",
+      "page": 4,
+      "level": 1,
+      "y": 0.40083
+    },
+    {
+      "title": "MiniMax稀疏注意力2（MSA2）",
+      "page": 4,
+      "level": 2,
+      "y": 0.43429
+    },
+    {
+      "title": "多模态架构",
+      "page": 6,
+      "level": 2,
+      "y": 0.56638
+    },
+    {
+      "title": "Muon优化器",
+      "page": 8,
+      "level": 2,
+      "y": 0.09693
+    },
+    {
+      "title": "其他架构细节",
+      "page": 8,
+      "level": 2,
+      "y": 0.80595
+    },
+    {
+      "title": "通用基础设施",
+      "page": 10,
+      "level": 1,
+      "y": 0.39336
+    },
+    {
+      "title": "MSA2的系统设计",
+      "page": 10,
+      "level": 2,
+      "y": 0.42682
+    },
+    {
+      "title": "训练基础设施",
+      "page": 12,
+      "level": 2,
+      "y": 0.7346
+    },
+    {
+      "title": "推理框架",
+      "page": 17,
+      "level": 2,
+      "y": 0.30543
+    },
+    {
+      "title": "预训练",
+      "page": 22,
+      "level": 1,
+      "y": 0.62391
+    },
+    {
+      "title": "数据构建",
+      "page": 22,
+      "level": 2,
+      "y": 0.65737
+    },
+    {
+      "title": "训练设置",
+      "page": 22,
+      "level": 2,
+      "y": 0.80405
+    },
+    {
+      "title": "中期训练",
+      "page": 23,
+      "level": 1,
+      "y": 0.27909
+    },
+    {
+      "title": "数据构建",
+      "page": 23,
+      "level": 2,
+      "y": 0.31256
+    },
+    {
+      "title": "训练方案",
+      "page": 24,
+      "level": 2,
+      "y": 0.09693
+    },
+    {
+      "title": "后训练",
+      "page": 24,
+      "level": 1,
+      "y": 0.52238
+    },
+    {
+      "title": "MSynth：可扩展、标准化且覆盖全面的RL任务合成",
+      "page": 25,
+      "level": 2,
+      "y": 0.48678
+    },
+    {
+      "title": "领域专用强化学习",
+      "page": 28,
+      "level": 2,
+      "y": 0.65574
+    },
+    {
+      "title": "多教师同策略蒸馏",
+      "page": 32,
+      "level": 2,
+      "y": 0.74489
+    },
+    {
+      "title": "Forge：稳健高效的后训练基础设施",
+      "page": 36,
+      "level": 2,
+      "y": 0.6703
+    },
+    {
+      "title": "标准基准评测",
+      "page": 45,
+      "level": 2,
+      "y": 0.36454
+    },
+    {
+      "title": "真实任务表现",
+      "page": 48,
+      "level": 2,
+      "y": 0.09693
+    },
+    {
+      "title": "结论、局限与未来方向",
+      "page": 53,
+      "level": 1,
+      "y": 0.62355
+    },
+    {
+      "title": "参考文献",
+      "page": 55,
+      "level": 1,
+      "y": 0.09485
+    },
+    {
+      "title": "附录",
+      "page": 65,
+      "level": 1,
+      "y": 0.09485
+    },
+    {
+      "title": "贡献者",
+      "page": 65,
+      "level": 2,
+      "y": 0.12831
+    },
+    {
+      "title": "评测细节",
+      "page": 66,
+      "level": 2,
+      "y": 0.21711
+    },
+    {
+      "title": "Newton–Schulz迭代",
+      "page": 68,
+      "level": 2,
+      "y": 0.09693
+    }
+  ],
+  "original": {
+    "file": "2612.11484/paper.en.pdf",
+    "sourceUrl": "https://arxiv.org/pdf/2612.11484v1",
+    "pages": 78,
+    "sha256": "ec96430d49e661458e9883b6287f57541d7a7ec2656026756a588f3d2ab67a7f",
+    "outline": [
+      {
+        "title": "Introduction",
+        "page": 3,
+        "level": 1,
+        "y": 0.09616
+      },
+      {
+        "title": "Architecture",
+        "page": 4,
+        "level": 1,
+        "y": 0.75363
+      },
+      {
+        "title": "MiniMax Sparse Attention 2 (MSA2)",
+        "page": 4,
+        "level": 2,
+        "y": 0.78688
+      },
+      {
+        "title": "Multimodal Architecture",
+        "page": 7,
+        "level": 2,
+        "y": 0.68425
+      },
+      {
+        "title": "Muon Optimizer",
+        "page": 9,
+        "level": 2,
+        "y": 0.15316
+      },
+      {
+        "title": "Additional Architectural Details",
+        "page": 9,
+        "level": 2,
+        "y": 0.70053
+      },
+      {
+        "title": "General Infrastructures",
+        "page": 11,
+        "level": 1,
+        "y": 0.78947
+      },
+      {
+        "title": "System Design for MSA2",
+        "page": 11,
+        "level": 2,
+        "y": 0.82273
+      },
+      {
+        "title": "Training Infrastructure",
+        "page": 14,
+        "level": 2,
+        "y": 0.63916
+      },
+      {
+        "title": "Inference Framework",
+        "page": 19,
+        "level": 2,
+        "y": 0.77594
+      },
+      {
+        "title": "Pre-Training",
+        "page": 26,
+        "level": 1,
+        "y": 0.54886
+      },
+      {
+        "title": "Data Construction",
+        "page": 26,
+        "level": 2,
+        "y": 0.58211
+      },
+      {
+        "title": "Training Setups",
+        "page": 26,
+        "level": 2,
+        "y": 0.77594
+      },
+      {
+        "title": "Mid-Training",
+        "page": 27,
+        "level": 1,
+        "y": 0.34478
+      },
+      {
+        "title": "Data Construction",
+        "page": 27,
+        "level": 2,
+        "y": 0.37803
+      },
+      {
+        "title": "Training Recipe",
+        "page": 28,
+        "level": 2,
+        "y": 0.35916
+      },
+      {
+        "title": "Post-Training",
+        "page": 29,
+        "level": 1,
+        "y": 0.09616
+      },
+      {
+        "title": "MSynth: Scalable, Standardized, and Comprehensive RL Task Synthesis",
+        "page": 30,
+        "level": 2,
+        "y": 0.29867
+      },
+      {
+        "title": "Domain-Specialized Reinforcement Learning",
+        "page": 34,
+        "level": 2,
+        "y": 0.23431
+      },
+      {
+        "title": "Multi-Teacher On-Policy Distillation",
+        "page": 39,
+        "level": 2,
+        "y": 0.6462
+      },
+      {
+        "title": "Forge: Robust and High-Efficiency Post-Training Infrastructure",
+        "page": 43,
+        "level": 2,
+        "y": 0.80812
+      },
+      {
+        "title": "Standard Benchmark Evaluation",
+        "page": 54,
+        "level": 2,
+        "y": 0.51833
+      },
+      {
+        "title": "Performance on Real-World Tasks",
+        "page": 57,
+        "level": 2,
+        "y": 0.46791
+      },
+      {
+        "title": "Conclusion, Limitations, and Future Directions",
+        "page": 64,
+        "level": 1,
+        "y": 0.41303
+      },
+      {
+        "title": "References",
+        "page": 65,
+        "level": 1,
+        "y": 0.61228
+      },
+      {
+        "title": "Appendix",
+        "page": 75,
+        "level": 1,
+        "y": 0.09616
+      },
+      {
+        "title": "Contributors",
+        "page": 75,
+        "level": 2,
+        "y": 0.12942
+      },
+      {
+        "title": "Evaluation Details",
+        "page": 76,
+        "level": 2,
+        "y": 0.21814
+      },
+      {
+        "title": "Newton–Schulz Iterations",
+        "page": 78,
+        "level": 2,
+        "y": 0.21821
+      }
+    ]
+  }
+}

@@ -602,6 +602,20 @@
 		"dualBytes": null
 	},
 	{
+		"id": "2612.11484",
+		"title": "MiniMax-M4：在算力约束下提升模型智能",
+		"pages": 68,
+		"kind": "latex",
+		"arxiv": "https://arxiv.org/abs/2612.11484v1",
+		"pdf": "2612.11484/paper.zh.pdf",
+		"file": "2612.11484.pdf",
+		"bytes": 15656765,
+		"bilingual": false,
+		"dual": null,
+		"dualFile": null,
+		"dualBytes": null
+	},
+	{
 		"id": "latent-personal-memory",
 		"title": "Latent Personal Memory",
 		"pages": 17,
