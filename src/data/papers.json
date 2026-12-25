@@ -350,6 +350,20 @@
 		"dualBytes": null
 	},
 	{
+		"id": "2606.15007",
+		"title": "Nemotron 3 Ultra：面向智能体推理的开放高效 Mamba–Transformer 混合专家模型",
+		"pages": 55,
+		"kind": "latex",
+		"arxiv": "https://arxiv.org/abs/2606.15007v1",
+		"pdf": "2606.15007/paper.zh.pdf",
+		"file": "2606.15007.pdf",
+		"bytes": 4084618,
+		"bilingual": false,
+		"dual": null,
+		"dualFile": null,
+		"dualBytes": null
+	},
+	{
 		"id": "2607.07386",
 		"title": "Sparse Delta Memory：通过稀疏性扩展线性 RNN 的状态",
 		"pages": 18,

@@ -1,0 +1,650 @@
+{
+  "version": 1,
+  "pdfSha256": "a9cc0fe622b992080c96a5f4714c4dbda4ebd40bd52befff91e5d7510e32b9ba",
+  "outline": [
+    {
+      "title": "摘要",
+      "page": 1,
+      "level": 1,
+      "y": 0.10101
+    },
+    {
+      "title": "1 引言",
+      "page": 1,
+      "level": 1,
+      "y": 0.3715
+    },
+    {
+      "title": "2 预训练",
+      "page": 2,
+      "level": 1,
+      "y": 0.86138
+    },
+    {
+      "title": "2.1 模型架构",
+      "page": 3,
+      "level": 2,
+      "y": 0.16268
+    },
+    {
+      "title": "2.2 NVFP4 预训练",
+      "page": 3,
+      "level": 2,
+      "y": 0.83786
+    },
+    {
+      "title": "2.3 预训练数据",
+      "page": 5,
+      "level": 2,
+      "y": 0.181
+    },
+    {
+      "title": "2.3.1 代码数据更新",
+      "page": 5,
+      "level": 3,
+      "y": 0.26145
+    },
+    {
+      "title": "2.3.2 Nemotron-Pretraining-Multiple-Choice 与 Nemotron-Pretraining-Generative",
+      "page": 5,
+      "level": 3,
+      "y": 0.33852
+    },
+    {
+      "title": "2.3.3 Nemotron-Pretraining-Fact-Seeking",
+      "page": 5,
+      "level": 3,
+      "y": 0.61065
+    },
+    {
+      "title": "2.3.4 Nemotron-Pretraining-Moral-Scenarios",
+      "page": 5,
+      "level": 3,
+      "y": 0.76091
+    },
+    {
+      "title": "2.3.5 Nemotron-Pretraining-Legal",
+      "page": 5,
+      "level": 3,
+      "y": 0.85506
+    },
+    {
+      "title": "2.3.6 数据配比与训练顺序",
+      "page": 7,
+      "level": 3,
+      "y": 0.44464
+    },
+    {
+      "title": "2.4 超参数",
+      "page": 7,
+      "level": 2,
+      "y": 0.72325
+    },
+    {
+      "title": "2.5 长上下文扩展",
+      "page": 8,
+      "level": 2,
+      "y": 0.37576
+    },
+    {
+      "title": "2.6 基础模型评测",
+      "page": 8,
+      "level": 2,
+      "y": 0.59156
+    },
+    {
+      "title": "2.7 模型稳定性",
+      "page": 9,
+      "level": 2,
+      "y": 0.86015
+    },
+    {
+      "title": "3 后训练",
+      "page": 13,
+      "level": 1,
+      "y": 0.10101
+    },
+    {
+      "title": "3.1 监督微调",
+      "page": 13,
+      "level": 2,
+      "y": 0.54352
+    },
+    {
+      "title": "3.1.1 数据",
+      "page": 13,
+      "level": 3,
+      "y": 0.72095
+    },
+    {
+      "title": "3.1.2 数据打包",
+      "page": 16,
+      "level": 3,
+      "y": 0.51699
+    },
+    {
+      "title": "3.2 强化学习",
+      "page": 16,
+      "level": 2,
+      "y": 0.70755
+    },
+    {
+      "title": "3.3 MOPD",
+      "page": 17,
+      "level": 2,
+      "y": 0.13262
+    },
+    {
+      "title": "3.3.1 算法",
+      "page": 17,
+      "level": 3,
+      "y": 0.72563
+    },
+    {
+      "title": "3.3.2 专用教师模型",
+      "page": 18,
+      "level": 3,
+      "y": 0.61843
+    },
+    {
+      "title": "3.3.3 MOPD 预热",
+      "page": 21,
+      "level": 3,
+      "y": 0.78348
+    },
+    {
+      "title": "3.3.4 结果与讨论",
+      "page": 22,
+      "level": 3,
+      "y": 0.3487
+    },
+    {
+      "title": "3.3.5 局限与开放问题",
+      "page": 23,
+      "level": 3,
+      "y": 0.22113
+    },
+    {
+      "title": "3.4 多 token 预测增强训练（MTP Boosting）",
+      "page": 23,
+      "level": 2,
+      "y": 0.66829
+    },
+    {
+      "title": "3.5 推理效率与强度控制",
+      "page": 24,
+      "level": 2,
+      "y": 0.858
+    },
+    {
+      "title": "3.6 基础设施",
+      "page": 25,
+      "level": 2,
+      "y": 0.67329
+    },
+    {
+      "title": "3.6.1 用多 token 预测加速轨迹生成",
+      "page": 25,
+      "level": 3,
+      "y": 0.71609
+    },
+    {
+      "title": "3.6.2 扩展强化学习基础设施",
+      "page": 26,
+      "level": 3,
+      "y": 0.43034
+    },
+    {
+      "title": "3.6.3 后续工作",
+      "page": 29,
+      "level": 3,
+      "y": 0.74876
+    },
+    {
+      "title": "3.7 后训练模型评测",
+      "page": 29,
+      "level": 2,
+      "y": 0.86915
+    },
+    {
+      "title": "3.7.1 评测设置",
+      "page": 30,
+      "level": 3,
+      "y": 0.12123
+    },
+    {
+      "title": "3.7.2 评测结果",
+      "page": 31,
+      "level": 3,
+      "y": 0.68636
+    },
+    {
+      "title": "3.7.3 数学奥林匹克竞赛题上的测试时计算扩展",
+      "page": 32,
+      "level": 3,
+      "y": 0.59818
+    },
+    {
+      "title": "4 量化",
+      "page": 33,
+      "level": 1,
+      "y": 0.10101
+    },
+    {
+      "title": "4.1 如何选择每个元素的位数",
+      "page": 33,
+      "level": 2,
+      "y": 0.46097
+    },
+    {
+      "title": "4.2 FP4 量化算法实验",
+      "page": 33,
+      "level": 2,
+      "y": 0.87886
+    },
+    {
+      "title": "4.3 最终的权重与 GEMM 量化方案",
+      "page": 34,
+      "level": 2,
+      "y": 0.88709
+    },
+    {
+      "title": "4.4 Model-Optimizer 的软件支持",
+      "page": 35,
+      "level": 2,
+      "y": 0.49521
+    },
+    {
+      "title": "4.5 SSM 缓存优化",
+      "page": 35,
+      "level": 2,
+      "y": 0.77725
+    },
+    {
+      "title": "4.6 两代 GPU 共用一个 NVFP4 检查点",
+      "page": 37,
+      "level": 2,
+      "y": 0.41963
+    },
+    {
+      "title": "5 推理",
+      "page": 39,
+      "level": 1,
+      "y": 0.43393
+    },
+    {
+      "title": "5.1 不同服务场景下的性能",
+      "page": 39,
+      "level": 2,
+      "y": 0.59216
+    },
+    {
+      "title": "5.2 Ultra 规模下的推理",
+      "page": 40,
+      "level": 2,
+      "y": 0.53689
+    },
+    {
+      "title": "6 结论",
+      "page": 41,
+      "level": 1,
+      "y": 0.74134
+    },
+    {
+      "title": "贡献者",
+      "page": 42,
+      "level": 1,
+      "y": 0.12491
+    },
+    {
+      "title": "参考文献",
+      "page": 44,
+      "level": 1,
+      "y": 0.10101
+    },
+    {
+      "title": "A 后训练评测",
+      "page": 54,
+      "level": 1,
+      "y": 0.10101
+    },
+    {
+      "title": "A.1 基准设置细节",
+      "page": 54,
+      "level": 2,
+      "y": 0.12491
+    },
+    {
+      "title": "A.2 跨智能体框架的鲁棒性",
+      "page": 55,
+      "level": 2,
+      "y": 0.10101
+    }
+  ],
+  "original": {
+    "file": "2606.15007/paper.en.pdf",
+    "pages": 65,
+    "sourceUrl": "https://arxiv.org/pdf/2606.15007v1",
+    "sha256": "823d56f0712b06bc97ac230ad23bbfdceb1318f1131579e7ca4ede82dc587515",
+    "outline": [
+      {
+        "title": "Abstract",
+        "page": 1,
+        "level": 1,
+        "y": 0.23918
+      },
+      {
+        "title": "Introduction",
+        "page": 1,
+        "level": 1,
+        "y": 0.44868
+      },
+      {
+        "title": "Pretraining",
+        "page": 3,
+        "level": 1,
+        "y": 0.32305
+      },
+      {
+        "title": "Model Architecture",
+        "page": 3,
+        "level": 2,
+        "y": 0.43951
+      },
+      {
+        "title": "NVFP4 Pretraining",
+        "page": 3,
+        "level": 2,
+        "y": 0.76562
+      },
+      {
+        "title": "Pretraining Data",
+        "page": 4,
+        "level": 2,
+        "y": 0.72111
+      },
+      {
+        "title": "Code refresh",
+        "page": 4,
+        "level": 3,
+        "y": 0.80146
+      },
+      {
+        "title": "Nemotron-Pretraining-Multiple-Choice and Nemotron-Pretraining-Generative",
+        "page": 4,
+        "level": 3,
+        "y": 0.87838
+      },
+      {
+        "title": "Nemotron-Pretraining-Fact-Seeking",
+        "page": 6,
+        "level": 3,
+        "y": 0.27016
+      },
+      {
+        "title": "Nemotron-Pretraining-Moral-Scenarios",
+        "page": 6,
+        "level": 3,
+        "y": 0.46804
+      },
+      {
+        "title": "Nemotron-Pretraining-Legal",
+        "page": 6,
+        "level": 3,
+        "y": 0.57813
+      },
+      {
+        "title": "Data Mixture and Ordering",
+        "page": 8,
+        "level": 3,
+        "y": 0.37737
+      },
+      {
+        "title": "Hyperparameters",
+        "page": 8,
+        "level": 2,
+        "y": 0.75025
+      },
+      {
+        "title": "Long-Context Extension",
+        "page": 9,
+        "level": 2,
+        "y": 0.47151
+      },
+      {
+        "title": "Base Model Evaluations",
+        "page": 9,
+        "level": 2,
+        "y": 0.76654
+      },
+      {
+        "title": "Model Stability",
+        "page": 11,
+        "level": 2,
+        "y": 0.32303
+      },
+      {
+        "title": "Post-Training",
+        "page": 15,
+        "level": 1,
+        "y": 0.10101
+      },
+      {
+        "title": "Supervised Fine Tuning",
+        "page": 15,
+        "level": 2,
+        "y": 0.59238
+      },
+      {
+        "title": "Data",
+        "page": 15,
+        "level": 3,
+        "y": 0.78573
+      },
+      {
+        "title": "Data Packing",
+        "page": 19,
+        "level": 3,
+        "y": 0.72622
+      },
+      {
+        "title": "Reinforcement Learning",
+        "page": 20,
+        "level": 2,
+        "y": 0.19702
+      },
+      {
+        "title": "MOPD",
+        "page": 20,
+        "level": 2,
+        "y": 0.49191
+      },
+      {
+        "title": "Algorithm",
+        "page": 20,
+        "level": 3,
+        "y": 0.79183
+      },
+      {
+        "title": "Specialized Teachers",
+        "page": 22,
+        "level": 3,
+        "y": 0.3871
+      },
+      {
+        "title": "MOPD Warmup",
+        "page": 26,
+        "level": 3,
+        "y": 0.84535
+      },
+      {
+        "title": "Results and Discussions",
+        "page": 27,
+        "level": 3,
+        "y": 0.58062
+      },
+      {
+        "title": "Limitations and Open Problems",
+        "page": 28,
+        "level": 3,
+        "y": 0.56789
+      },
+      {
+        "title": "MTP Boosting",
+        "page": 29,
+        "level": 2,
+        "y": 0.40708
+      },
+      {
+        "title": "Reasoning Efficiency and Control",
+        "page": 30,
+        "level": 2,
+        "y": 0.83875
+      },
+      {
+        "title": "Infrastructure",
+        "page": 31,
+        "level": 2,
+        "y": 0.75378
+      },
+      {
+        "title": "Accelerating Rollout Generation with Multi-Token Prediction",
+        "page": 31,
+        "level": 3,
+        "y": 0.79655
+      },
+      {
+        "title": "Scaling RL Infrastructure",
+        "page": 32,
+        "level": 3,
+        "y": 0.57972
+      },
+      {
+        "title": "Future Work",
+        "page": 36,
+        "level": 3,
+        "y": 0.61692
+      },
+      {
+        "title": "Post-trained Model Evaluations",
+        "page": 36,
+        "level": 2,
+        "y": 0.75374
+      },
+      {
+        "title": "Evaluation Setup",
+        "page": 36,
+        "level": 3,
+        "y": 0.7965
+      },
+      {
+        "title": "Evaluation Results",
+        "page": 38,
+        "level": 3,
+        "y": 0.80623
+      },
+      {
+        "title": "Test-time Scaling in Math Olympiad Problems",
+        "page": 39,
+        "level": 3,
+        "y": 0.61545
+      },
+      {
+        "title": "Quantization",
+        "page": 41,
+        "level": 1,
+        "y": 0.10101
+      },
+      {
+        "title": "Bits per Element Selection",
+        "page": 41,
+        "level": 2,
+        "y": 0.49519
+      },
+      {
+        "title": "FP4 Algorithm Experiments",
+        "page": 42,
+        "level": 2,
+        "y": 0.65894
+      },
+      {
+        "title": "Final Weight and GEMM Quantization Recipe",
+        "page": 43,
+        "level": 2,
+        "y": 0.56795
+      },
+      {
+        "title": "Software Support in Model-Optimizer ",
+        "page": 43,
+        "level": 2,
+        "y": 0.81968
+      },
+      {
+        "title": "SSM Cache Optimization",
+        "page": 44,
+        "level": 2,
+        "y": 0.59564
+      },
+      {
+        "title": "One NVFP4 checkpoint",
+        "page": 45,
+        "level": 2,
+        "y": 0.69927
+      },
+      {
+        "title": "Inference",
+        "page": 48,
+        "level": 1,
+        "y": 0.10101
+      },
+      {
+        "title": "Performance across serving regimes",
+        "page": 48,
+        "level": 2,
+        "y": 0.29145
+      },
+      {
+        "title": "Inference at Ultra Scale",
+        "page": 48,
+        "level": 2,
+        "y": 0.86111
+      },
+      {
+        "title": "Conclusion",
+        "page": 51,
+        "level": 1,
+        "y": 0.3731
+      },
+      {
+        "title": "Contributors",
+        "page": 51,
+        "level": 1,
+        "y": 0.56792
+      },
+      {
+        "title": "References",
+        "page": 54,
+        "level": 1,
+        "y": 0.10204
+      },
+      {
+        "title": "Post-training Evaluations",
+        "page": 64,
+        "level": 1,
+        "y": 0.10101
+      },
+      {
+        "title": "Benchmark Details",
+        "page": 64,
+        "level": 2,
+        "y": 0.12491
+      },
+      {
+        "title": "Harness Robustness",
+        "page": 64,
+        "level": 2,
+        "y": 0.71864
+      }
+    ]
+  }
+}
