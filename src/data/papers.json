@@ -322,6 +322,20 @@
 		"dualBytes": null
 	},
 	{
+		"id": "2604.12374",
+		"title": "Nemotron 3 Super：面向智能体推理的开放高效 Mamba–Transformer 混合专家模型",
+		"pages": 46,
+		"kind": "latex",
+		"arxiv": "https://arxiv.org/abs/2604.12374v1",
+		"pdf": "2604.12374/paper.zh.pdf",
+		"file": "2604.12374.pdf",
+		"bytes": 5044644,
+		"bilingual": false,
+		"dual": null,
+		"dualFile": null,
+		"dualBytes": null
+	},
+	{
 		"id": "2605.22791",
 		"title": "Gated DeltaNet-2：解耦线性注意力中的擦除与写入",
 		"pages": 32,

@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "pdfSha256": "3300c98909752f9049ad35e265530d4026c208ab900b480cb7cc7d218a8bf36c",
+  "outline": [
+    {
+      "title": "摘要",
+      "page": 1,
+      "level": 1,
+      "y": 0.21012
+    },
+    {
+      "title": "1 引言",
+      "page": 1,
+      "level": 1,
+      "y": 0.39566
+    },
+    {
+      "title": "2 预训练",
+      "page": 2,
+      "level": 1,
+      "y": 0.65382
+    },
+    {
+      "title": "2.1 模型架构",
+      "page": 2,
+      "level": 2,
+      "y": 0.77083
+    },
+    {
+      "title": "2.1.1 LatentMoE：针对硬件特性设计专家，提高每字节所能达到的准确率",
+      "page": 3,
+      "level": 3,
+      "y": 0.63475
+    },
+    {
+      "title": "2.1.2 多 token 预测",
+      "page": 5,
+      "level": 3,
+      "y": 0.18265
+    },
+    {
+      "title": "2.1.3 交错排列的 MoE 架构与全局锚点",
+      "page": 6,
+      "level": 3,
+      "y": 0.67337
+    },
+    {
+      "title": "2.2 NVFP4 预训练",
+      "page": 7,
+      "level": 2,
+      "y": 0.24982
+    },
+    {
+      "title": "2.3 预训练数据",
+      "page": 10,
+      "level": 2,
+      "y": 0.09906
+    },
+    {
+      "title": "2.3.1 数据集",
+      "page": 10,
+      "level": 3,
+      "y": 0.12557
+    },
+    {
+      "title": "2.3.2 基于编程概念合成的代码数据",
+      "page": 10,
+      "level": 3,
+      "y": 0.20325
+    },
+    {
+      "title": "2.3.3 无条件合成的算法题",
+      "page": 10,
+      "level": 3,
+      "y": 0.51429
+    },
+    {
+      "title": "2.3.4 合成经济学数据",
+      "page": 10,
+      "level": 3,
+      "y": 0.80923
+    },
+    {
+      "title": "2.3.5 合成形式逻辑数据",
+      "page": 11,
+      "level": 3,
+      "y": 0.15047
+    },
+    {
+      "title": "2.3.6 合成选择题数据",
+      "page": 11,
+      "level": 3,
+      "y": 0.26056
+    },
+    {
+      "title": "2.3.7 数据配比与训练顺序",
+      "page": 11,
+      "level": 3,
+      "y": 0.55574
+    },
+    {
+      "title": "2.4 超参数",
+      "page": 12,
+      "level": 2,
+      "y": 0.33096
+    },
+    {
+      "title": "2.5 跟踪评测检查点合并的效果",
+      "page": 12,
+      "level": 2,
+      "y": 0.59674
+    },
+    {
+      "title": "2.6 长上下文扩展",
+      "page": 13,
+      "level": 2,
+      "y": 0.62333
+    },
+    {
+      "title": "2.7 基础模型评测",
+      "page": 14,
+      "level": 2,
+      "y": 0.80673
+    },
+    {
+      "title": "3 后训练",
+      "page": 16,
+      "level": 1,
+      "y": 0.09693
+    },
+    {
+      "title": "3.1 监督微调",
+      "page": 16,
+      "level": 2,
+      "y": 0.48186
+    },
+    {
+      "title": "3.1.1 数据",
+      "page": 17,
+      "level": 3,
+      "y": 0.58718
+    },
+    {
+      "title": "3.1.2 SFT 数据配比",
+      "page": 21,
+      "level": 3,
+      "y": 0.68776
+    },
+    {
+      "title": "3.1.3 推理控制",
+      "page": 21,
+      "level": 3,
+      "y": 0.79786
+    },
+    {
+      "title": "3.2 强化学习",
+      "page": 22,
+      "level": 2,
+      "y": 0.48347
+    },
+    {
+      "title": "3.2.1 第一阶段：多环境可验证奖励强化学习",
+      "page": 22,
+      "level": 3,
+      "y": 0.7919
+    },
+    {
+      "title": "3.2.2 第二阶段：面向软件工程的端到端强化学习",
+      "page": 23,
+      "level": 3,
+      "y": 0.66608
+    },
+    {
+      "title": "3.2.3 第三阶段：基于人类反馈的强化学习",
+      "page": 23,
+      "level": 3,
+      "y": 0.80837
+    },
+    {
+      "title": "3.2.4 算法",
+      "page": 24,
+      "level": 3,
+      "y": 0.16656
+    },
+    {
+      "title": "3.2.5 基础设施",
+      "page": 24,
+      "level": 3,
+      "y": 0.62267
+    },
+    {
+      "title": "3.3 后训练模型评测",
+      "page": 27,
+      "level": 2,
+      "y": 0.09906
+    },
+    {
+      "title": "4 面向推理的量化",
+      "page": 27,
+      "level": 1,
+      "y": 0.74802
+    },
+    {
+      "title": "4.1 Nemotron 3 Super 的 FP8 检查点",
+      "page": 28,
+      "level": 2,
+      "y": 0.09906
+    },
+    {
+      "title": "4.2 Nemotron 3 Super 的 FP4 检查点",
+      "page": 28,
+      "level": 2,
+      "y": 0.50061
+    },
+    {
+      "title": "4.3 Mamba 状态量化",
+      "page": 29,
+      "level": 2,
+      "y": 0.66285
+    },
+    {
+      "title": "5 结论",
+      "page": 31,
+      "level": 1,
+      "y": 0.7479
+    },
+    {
+      "title": "贡献者",
+      "page": 32,
+      "level": 1,
+      "y": 0.09693
+    },
+    {
+      "title": "参考文献",
+      "page": 34,
+      "level": 1,
+      "y": 0.09693
+    },
+    {
+      "title": "A 各项基准上的检查点合并效果",
+      "page": 44,
+      "level": 1,
+      "y": 0.09693
+    },
+    {
+      "title": "B FP4 训练后量化（PTQ）算法细节",
+      "page": 44,
+      "level": 1,
+      "y": 0.71731
+    },
+    {
+      "title": "B.1 PTQ 算法消融实验",
+      "page": 44,
+      "level": 2,
+      "y": 0.75082
+    },
+    {
+      "title": "B.2 AutoQuantize 算法",
+      "page": 45,
+      "level": 2,
+      "y": 0.32151
+    },
+    {
+      "title": "B.2.1 考虑部署限制的搜索",
+      "page": 45,
+      "level": 3,
+      "y": 0.74409
+    }
+  ],
+  "original": {
+    "file": "2604.12374/paper.en.pdf",
+    "pages": 51,
+    "sourceUrl": "https://arxiv.org/pdf/2604.12374v1",
+    "sha256": "fa7e8a9a1a8f9f716e38e46170371d4bc67c3f6d1ac3e4857c574e911f0e107f",
+    "outline": [
+      {
+        "title": "Abstract",
+        "page": 1,
+        "level": 1,
+        "y": 0.23562
+      },
+      {
+        "title": "Introduction",
+        "page": 1,
+        "level": 1,
+        "y": 0.47449
+      },
+      {
+        "title": "Pretraining",
+        "page": 3,
+        "level": 1,
+        "y": 0.15592
+      },
+      {
+        "title": "Model Architecture",
+        "page": 3,
+        "level": 2,
+        "y": 0.30638
+      },
+      {
+        "title": "LatentMoE: Hardware-Aware Expert Design for Improved Accuracy per Byte",
+        "page": 4,
+        "level": 3,
+        "y": 0.21466
+      },
+      {
+        "title": "Multi-Token Prediction",
+        "page": 5,
+        "level": 3,
+        "y": 0.81994
+      },
+      {
+        "title": "Hybrid Interleaved MoE Architecture and Global Anchors",
+        "page": 7,
+        "level": 3,
+        "y": 0.6746
+      },
+      {
+        "title": "NVFP4 Pretraining",
+        "page": 8,
+        "level": 2,
+        "y": 0.33816
+      },
+      {
+        "title": "Pretraining Data",
+        "page": 11,
+        "level": 2,
+        "y": 0.46906
+      },
+      {
+        "title": "Data",
+        "page": 11,
+        "level": 3,
+        "y": 0.49556
+      },
+      {
+        "title": "Synthetic Code Concepts",
+        "page": 11,
+        "level": 3,
+        "y": 0.57346
+      },
+      {
+        "title": "Synthetic Unconditional Algorithmic",
+        "page": 12,
+        "level": 3,
+        "y": 0.26304
+      },
+      {
+        "title": "Synthetic Economics",
+        "page": 12,
+        "level": 3,
+        "y": 0.65345
+      },
+      {
+        "title": "Synthetic Formal Logic",
+        "page": 12,
+        "level": 3,
+        "y": 0.84268
+      },
+      {
+        "title": "Synthetic Multiple Choice",
+        "page": 13,
+        "level": 3,
+        "y": 0.1839
+      },
+      {
+        "title": "Data Mixture and Ordering",
+        "page": 13,
+        "level": 3,
+        "y": 0.57563
+      },
+      {
+        "title": "Hyperparameters",
+        "page": 14,
+        "level": 2,
+        "y": 0.39918
+      },
+      {
+        "title": "Tracking Merge Evaluation",
+        "page": 14,
+        "level": 2,
+        "y": 0.74542
+      },
+      {
+        "title": "Long-Context Extension",
+        "page": 16,
+        "level": 2,
+        "y": 0.10032
+      },
+      {
+        "title": "Base Model Evaluations",
+        "page": 16,
+        "level": 2,
+        "y": 0.30976
+      },
+      {
+        "title": "Post-Training",
+        "page": 18,
+        "level": 1,
+        "y": 0.09848
+      },
+      {
+        "title": "Supervised Fine Tuning",
+        "page": 18,
+        "level": 2,
+        "y": 0.51822
+      },
+      {
+        "title": "Data",
+        "page": 19,
+        "level": 3,
+        "y": 0.47159
+      },
+      {
+        "title": "SFT Data Blend",
+        "page": 25,
+        "level": 3,
+        "y": 0.57635
+      },
+      {
+        "title": "Reasoning Control",
+        "page": 25,
+        "level": 3,
+        "y": 0.70253
+      },
+      {
+        "title": "Reinforcement Learning",
+        "page": 26,
+        "level": 2,
+        "y": 0.45825
+      },
+      {
+        "title": "Stage 1: Multi-environment RL from Verifiable Rewards",
+        "page": 26,
+        "level": 3,
+        "y": 0.84268
+      },
+      {
+        "title": "Stage 2: End-to-end RL for Software Engineering",
+        "page": 28,
+        "level": 3,
+        "y": 0.10032
+      },
+      {
+        "title": "Stage 3: Reinforcement Learning from Human Feedback",
+        "page": 28,
+        "level": 3,
+        "y": 0.25826
+      },
+      {
+        "title": "Algorithm",
+        "page": 28,
+        "level": 3,
+        "y": 0.45643
+      },
+      {
+        "title": "Infrastructure",
+        "page": 29,
+        "level": 3,
+        "y": 0.22413
+      },
+      {
+        "title": "Post-trained Model Evaluations",
+        "page": 30,
+        "level": 2,
+        "y": 0.81271
+      },
+      {
+        "title": "Quantization For Inference",
+        "page": 33,
+        "level": 1,
+        "y": 0.09848
+      },
+      {
+        "title": "Nemotron 3 Super FP8 Checkpoint",
+        "page": 33,
+        "level": 2,
+        "y": 0.20062
+      },
+      {
+        "title": "Nemotron 3 Super FP4 Checkpoint",
+        "page": 33,
+        "level": 2,
+        "y": 0.61808
+      },
+      {
+        "title": "Mamba State Quantization",
+        "page": 35,
+        "level": 2,
+        "y": 0.7879
+      },
+      {
+        "title": "Conclusion",
+        "page": 37,
+        "level": 1,
+        "y": 0.40505
+      },
+      {
+        "title": "Contributors",
+        "page": 37,
+        "level": 1,
+        "y": 0.60393
+      },
+      {
+        "title": "References",
+        "page": 40,
+        "level": 1,
+        "y": 0.09848
+      },
+      {
+        "title": "Per-Benchmark Merge Evaluation",
+        "page": 49,
+        "level": 1,
+        "y": 0.09848
+      },
+      {
+        "title": "FP4 Post Training Quantization (PTQ) Algorithm Details",
+        "page": 49,
+        "level": 1,
+        "y": 0.73495
+      },
+      {
+        "title": "PTQ Algorithm Ablation",
+        "page": 49,
+        "level": 2,
+        "y": 0.76818
+      },
+      {
+        "title": "AutoQuantize Algorithm",
+        "page": 50,
+        "level": 2,
+        "y": 0.32649
+      },
+      {
+        "title": "Deployment-Restriction-Aware Search",
+        "page": 50,
+        "level": 3,
+        "y": 0.82659
+      }
+    ]
+  }
+}
